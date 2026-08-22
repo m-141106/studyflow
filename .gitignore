@@ -1,0 +1,23 @@
+# Backend environment variables and secrets
+/backend/.env
+/backend/.env.*
+!/backend/.env.example
+
+# Python cache
+/backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Python virtual environments
+/backend/venv/
+/backend/.venv/
+/backend/env/
+
+# General environment files
+.env
+.env.local
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
