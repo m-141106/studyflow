@@ -28,7 +28,13 @@ app.include_router(auth_router)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    Best fix: dono origins allow kar do:
+
+allow_origins=[
+    "http://localhost:3000",
+    "https://studyflow-plum-nine.vercel.app",
+    "https://studyflow-madhura3.vercel.app",
+],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
